@@ -1,0 +1,132 @@
+\documentclass[11pt]{report}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage[margin=1in]{geometry}
+
+\renewcommand\qedsymbol{OE$\Delta$}
+
+\begin{document}
+\chapter{Exercises 1A}
+\section{Problem 1}
+    Show that $\alpha + \beta = \beta + \alpha$ for all $\alpha, \beta \in \mathbb{C}$.
+    
+    \subsection{Solution}
+        \begin{proof}
+            Let $\alpha = a + ib$ and $\beta = c + id$ for $a, b, c, d \in \mathbb{R}$.
+            Therefore, including by the distributive property, 
+            \begin{equation}
+                \alpha + \beta = a + ib + c + id = (a + c) + i(b + d)
+            \end{equation}
+            Then use the commutative property for real numbers.
+            \begin{equation}
+                \alpha + \beta = (c + a) + i(d + b)
+            \end{equation}
+            Use the distributive property again, then accumulate the two numbers.
+            \begin{equation}
+                \alpha + \beta = c + id + a + ib = \beta + \alpha
+            \end{equation}
+        \end{proof}
+
+\section{Problem 2}
+    Show that $(\alpha + \beta) + \lambda = \alpha + (\beta + \lambda)$ for all $\alpha, \beta, \lambda \in \mathbb{C}$.
+
+    \subsection{Solution}
+        \begin{proof}
+            Let $\alpha = a + bi$, $\beta = c + di$, and $\lambda = e + fi$.
+            First we compute $(\alpha + \beta) + \lambda$, using the distributive and associative properties.
+            \begin{align}
+                (\alpha + \beta) + \lambda  &=  (a + bi + c + di) + e + fi
+                    =   (a + c) + i(b + d) + e + fi\\
+                    &=  (a + c + e) + i(b + d + f)\\
+                \alpha + (\beta + \lambda)  &=  a + bi + (c + di + e + fi)
+                    =   a + bi + (c + e) + i(d + f)\\
+                    &=  (a + c + e) + i(b + d + f)
+            \end{align}
+            Therefore, transistively, $(\alpha + \beta) + \lambda = \alpha + (\beta + \lambda)$.
+        \end{proof}
+
+\section{Problem 3}
+    Show that $(\alpha \beta) \lambda = \alpha (\beta \lambda)$ for all $\alpha, \beta, \lambda \in \mathbb{C}$.
+
+    \subsection{Solution}
+    \begin{proof}
+        Let $\alpha = a + bi$, $\beta = c + di$, and $\lambda = e + fi$ for $a, b, c, d, e, f \in \mathbb{R}$.
+        Begin by computing $\alpha \beta$ and $\beta \lambda$.
+        \begin{align}
+            \alpha \beta    &=  (a + bi) (c + di)
+                =   (ac - bd) + i(ad + bc)\\
+            \beta \lambda   &=  (c + di) (e + fi)
+                =   (ce - df) + i(cf + de)
+        \end{align}
+        Now we can multiply them by $\lambda$ and $\alpha$ respectively.
+        \begin{align}
+            (\alpha\beta)\lambda    &=  \left( (ac - bd) + i(ad + bc) \right) (e + fi)\\
+                &=  e(ac - bd) + if(ac - bd) + ei(ad + bc) + fi^2(ad + bc)\\
+                &=  (ace - bde - adf - bcf) + i(acf - bdf + ade + bce)\\
+            \alpha(\beta\lambda)    &=  (a + bi) \left( (ce - df) + i(cf + de) \right)\\
+                &=  a(ce - df) + ib(ce - df) + ia(cf + de) - b(cf + de)\\
+                &=  (ace - adf - bcf - bde) + i(bce - bdf + acf + ade)\\
+                &=  (ace - bde - adf - bcf) + i(acf - bdf + ade + bce)
+        \end{align}
+        Therefore, transistively, $(\alpha \beta) \lambda = \alpha (\beta \lambda)$.
+    \end{proof}
+
+\section{Problem 4}
+    Show that $\lambda (\alpha + \beta) = \lambda \alpha + \lambda \beta$ for all $\alpha, \beta, \lambda \in \mathbb{C}$.
+
+    \subsection{Solution}
+    \begin{proof}
+        Let $\alpha = a + bi$, $\beta = c + di$, and $\lambda = e + fi$ for $a, b, c, d, e, f \in \mathbb{R}$.
+        First we compute $\alpha + \beta$, $\lambda \alpha$, and $\lambda \beta$.
+        \begin{align}
+            \alpha + \beta  &=  a + bi + c + di
+                =   (a + c) + i(b + d)\\
+            \lambda \alpha  &=  (e + fi) (a + bi)
+                =   (ae - bf) + i(af + be)\\
+            \lambda \beta   &=  (e + fi) (c + di)
+                =   (ce - df) + f(cf + de)
+        \end{align}
+        Add $\lambda \alpha$ and $\lambda \beta$ together.
+        \begin{align}
+            \lambda \alpha + \lambda \beta  &=  (ae - bf) + i(af + be) + (ce - df) + f(cf + de)\\
+                &=  (ae + ce - bf - df) + i(af + cf + be + de)\\
+            \lambda (\alpha + \beta)    &=  (e + fi)\left( (a + c) + i(b + d) \right)\\
+                &=  (ae + ce - bf - df) + i(af + cf + be + de)
+        \end{align}
+        Ergo, transistively, $\lambda (\alpha + \beta) = \lambda \alpha + \lambda \beta$.
+    \end{proof}
+\pagebreak
+
+\section{Problem 5}
+    Show that for every $\alpha \in \mathbb{C}$, there exists a unique $\beta \in \mathbb{C}$ such that $\alpha + \beta = 0$.
+    
+    \subsection{Solution}
+    \begin{proof}
+        Let $\alpha = a + bi$.
+        By the additive inverse, there exists a unique $a' \in \mathbb{R}$ so that $a + a' = 0$, and a unique $b' \in \mathbb{R}$ so that $b + b' = 0$ so $i(b + b') = 0$.
+        Thus, $(a + a') + i(b + b') = 0$.
+        By the distributive property, $a + bi + a' + b'i = 0$.
+        Let $\beta = a' + b'i$, which exists and is unique since all its components exist and are unique.
+        Ergo, there exists a unique $\beta \in \mathbb{C}$ so that $\alpha + \beta = 0$.
+    \end{proof}
+
+\section{Problem 6}
+    Show that for every $\alpha \in \mathbb{C}$ with $\alpha \neq 0$, there exists a unique $\beta \in \mathbb{C}$ such that $\alpha \beta = 1$.
+
+    \subsection{Solution}
+    \begin{proof}
+        Let $\alpha = a + bi$ and let $\gamma = c + di$, then multiply them together.
+        \begin{equation}
+            \alpha\gamma    =   (ac - bd) + i(ad + bc)
+        \end{equation}
+        We want to prove that it is possible that $ad + bc = 0$ while $ac - bd = 1$.
+        Suppose that $bc$ is the additive inverse of $ad$, meaning that $ad + bc = 0$ and therefore $ad = -bc$
+    \end{proof}
+
+\section{Problem 7}
+    Show that $\frac{-1 + \sqrt{3}i}{2}$ is a cube root of $1$ (meaning that its cube equals $1$).
+
+\section{Problem 8}
+    Find two distinct square roots of $i$.
+\end{document}
