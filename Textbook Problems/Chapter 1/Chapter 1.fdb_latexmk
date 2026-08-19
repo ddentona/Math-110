@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1787097799.19291 "/Users/denton/Documents/other/Math 110/Textbook Problems/Chapter 1/Chapter 1.tex" "Chapter 1.pdf" "Chapter 1" 1787097799.5625 0
-  "/Users/denton/Documents/other/Math 110/Textbook Problems/Chapter 1/Chapter 1.tex" 1787097799.02265 6047 f021b098d1a4d2dd2dbdb0586862a57e ""
+["pdflatex"] 1787181717.46221 "/Users/denton/Documents/other/Math 110/Textbook Problems/Chapter 1/Chapter 1.tex" "Chapter 1.pdf" "Chapter 1" 1787181717.83291 0
+  "/Users/denton/Documents/other/Math 110/Textbook Problems/Chapter 1/Chapter 1.tex" 1787181717.29373 7259 7e53529b8b9a666e09990a2512b16503 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1246382020 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
@@ -23,9 +23,11 @@
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmsy8.tfm" 1136768653 1120 8b7d695260f3cff42e636090a8002094 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmti10.tfm" 1136768653 1480 aa8e34af0eb6a2941b776984cf1dfdc4 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb" 1248133631 32080 340ef9bf63678554ee606688e7b5339d ""
+  "/usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb" 1248133631 30251 6afa5cb1d0204815a708a080681d4674 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb" 1248133631 36299 5f9df58c2139e7edcf37c8fca4bd384d ""
   "/usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb" 1248133631 35469 70d41d2b9ea31d5d813066df7c99281c ""
   "/usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb" 1248133631 35752 024fb6c41858982481f6968b5fc26508 ""
+  "/usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb" 1248133631 32734 69e00a6b65cedb993666e42eedb3d48f ""
   "/usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb" 1248133631 32726 0a1aea6fcd6468ee2cf64d891f5c43c8 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb" 1248133631 32569 5e5ddc8df908dea60932f3c484a54c0d ""
   "/usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb" 1248133631 32626 4f5c1b83753b1dd3a97d1b399a005b4b ""
@@ -52,8 +54,8 @@
   "/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1752176730 5467155 19efa205003f9ecad95fbbaa6ff24da1 ""
   "/usr/local/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1741450574 3345740 46b66fdb0378f7bf5921b5eabf1762b8 ""
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
-  "Chapter 1.aux" 1787097799.5263 1618 21210c04edc2116be89448de7ae3e054 "pdflatex"
-  "Chapter 1.tex" 1787097799.02265 6047 f021b098d1a4d2dd2dbdb0586862a57e ""
+  "Chapter 1.aux" 1787181717.79668 1618 21210c04edc2116be89448de7ae3e054 "pdflatex"
+  "Chapter 1.tex" 1787181717.29373 7259 7e53529b8b9a666e09990a2512b16503 ""
   (generated)
   "Chapter 1.aux"
   "Chapter 1.log"

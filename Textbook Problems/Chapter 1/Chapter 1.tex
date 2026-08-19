@@ -115,13 +115,34 @@
     Show that for every $\alpha \in \mathbb{C}$ with $\alpha \neq 0$, there exists a unique $\beta \in \mathbb{C}$ such that $\alpha \beta = 1$.
 
     \subsection{Solution}
+    First we prove that for $a,b \in \mathbb{C}$, then if $ab = 0$, then $a = 0$ or $b = 0$.
+    \begin{proof}
+        
+    \end{proof}
     \begin{proof}
         Let $\alpha = a + bi$ and let $\gamma = c + di$, then multiply them together.
         \begin{equation}
             \alpha\gamma    =   (ac - bd) + i(ad + bc)
         \end{equation}
         We want to prove that it is possible that $ad + bc = 0$ while $ac - bd = 1$.
-        Suppose that $bc$ is the additive inverse of $ad$, meaning that $ad + bc = 0$ and therefore $ad = -bc$
+        Suppose that $bc$ is the additive inverse of $ad$, meaning that $ad + bc = 0$ and therefore $ad = -bc$ and $d = -\frac{bc}{a}$.
+        This would mean that $ac - bd = ac + \frac{b^2 c}{a} = c \left( a + \frac{b^2}{a} \right)$.
+        If $ac - bd = 1$, then $c \left( a + \frac{b^2}{a} \right) = 1$ and $c = \frac{a}{a^2 + b^2}$.
+        Thus, $d = -\frac{bc}{a} = -\frac{b}{a} * \frac{a}{a^2 + b^2} = -\frac{b}{a^2 + b^2}$.
+        Hence, if $\beta = \frac{a}{a^2 + b^2} - \frac{b}{a^2 + b^2}i$, we can compute compute $\alpha\beta$.
+        \begin{align}
+            \alpha\beta &=  \left( a + bi \right) \left( \frac{a}{a^2 + b^2} - \frac{b}{a^2 + b^2}i \right)
+                =   \left( \frac{a^2 + b^2}{a^2 + b^2} \right) + i\left( -\frac{ab}{a^2 + b^2} + \frac{ab}{a^2 + b^2} \right)
+                =   1 + 0i
+        \end{align}
+
+        To prove uniqueness, we just need to prove that if $w,x,y,z \in \mathbb{C}$ and $xy = w$ and $xz = w$ and $x \neq 0$, then $y = z$.
+        We can subtract $xy = w$ and $xz = w$ and use the distributive property.
+        \begin{align}
+            xy - xz &=  0\\
+            x(y - z)    &=  0
+        \end{align}
+        By this, 
     \end{proof}
 
 \section{Problem 7}
