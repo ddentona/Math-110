@@ -117,7 +117,25 @@
     \subsection{Solution}
     First we prove that for $a,b \in \mathbb{C}$, then if $ab = 0$, then $a = 0$ or $b = 0$.
     \begin{proof}
-        
+        Let $a,b \in \mathbb{C}$ and $ab = 0$.
+        By the additive inverse, there exists $-ab$ so that $ab + (-ab) = 0$.
+        \begin{gather}
+            ab + (-ab) = 0 = ab\\
+            -ab = 0
+        \end{gather}
+        We can then use the distributive property.
+        \begin{gather}
+            (a - a)b = 0 = ab
+        \end{gather}
+        Without loss of generality, suppose that $b \neq 0$, which we will prove implies that $a = 0$.
+        It is possible that both $a = 0$ and $b = 0$ and $ab = 0$, but that would satisfy the requirements of the proof already.
+        Divide both sides by $b$.
+        \begin{gather}
+            a - a = a\\
+            -a = 0\\
+            a = 0
+        \end{gather}
+        Ergo, if $ab = 0$, then $a = 0$ or $b = 0$.
     \end{proof}
     \begin{proof}
         Let $\alpha = a + bi$ and let $\gamma = c + di$, then multiply them together.
@@ -142,12 +160,101 @@
             xy - xz &=  0\\
             x(y - z)    &=  0
         \end{align}
-        By this, 
+        By this, we proved earlier that nis means that either $x = 0$ or $y - z = 0$.
+        Since we have as a given that $x \neq 0$, this means that $y - z = 0$ and therefore that $y = z$.
+        This proves uniqueness.
     \end{proof}
 
 \section{Problem 7}
     Show that $\frac{-1 + \sqrt{3}i}{2}$ is a cube root of $1$ (meaning that its cube equals $1$).
 
+    \subsection{Solution}
+    \begin{proof}
+        Suppose $x = -\frac{1}{2} + i\frac{\sqrt{3}}{2}$ and compute $x^2$.
+        \begin{align}
+            x^2 &=  x * x
+                =   \left( -\frac{1}{2} + i\frac{\sqrt{3}}{2} \right) \left( -\frac{1}{2} + i\frac{\sqrt{3}}{2} \right)
+                =   \frac{1}{4} - \frac{3}{4} - i\frac{\sqrt{3}}{2}
+                =   -\frac{1}{2} - i\frac{\sqrt{3}}{2}
+        \end{align}
+        Now compute $x^3 = x^2 * x$.
+        \begin{align}
+            x^3 &=  x^2 * x
+                =   \left( -\frac{1}{2} - i\frac{\sqrt{3}}{2} \right) \left( -\frac{1}{2} + i\frac{\sqrt{3}}{2} \right)
+                =   \frac{1}{4} + \frac{3}{4} + i\frac{\sqrt{3}}{4} - i\frac{\sqrt{3}}{4}
+                =   1
+        \end{align}
+    \end{proof}
+
 \section{Problem 8}
     Find two distinct square roots of $i$.
+
+    \subsection{Solution}
+        $a = \frac{\sqrt{2}}{2} + i\frac{\sqrt{2}}{2}$ and $b = -\frac{\sqrt{2}}{2} - i\frac{\sqrt{2}}{2}$.
+        \begin{align}
+            a^2 &=  \left( \frac{\sqrt{2}}{2} + i\frac{\sqrt{2}}{2} \right) \left( \frac{\sqrt{2}}{2} + i\frac{\sqrt{2}}{2} \right)
+                =   \frac{2}{4} - \frac{2}{4} + i\frac{2}{4} + i\frac{2}{4}
+                =   0 + i
+                =   i\\
+            b^2 &=  \left( -\frac{\sqrt{2}}{2} - i\frac{\sqrt{2}}{2} \right) \left( -\frac{\sqrt{2}}{2} - i\frac{\sqrt{2}}{2} \right)
+                =   \frac{2}{4} - \frac{2}{4} + i\frac{2}{4} + i\frac{2}{4}
+                =   0 + i
+                =   i
+        \end{align}
+
+\section{Problem 9}
+    Find $x \in \mathbb{R}^4$ such that $(4, -3, 1, 7) + 2x = (5, 9, -6, 8)$.
+
+    \subsection{Solution}
+        We can rewrite $x$ as $(a,b,c,d)$, which would be independent.
+        \begin{align}
+            4 + 2a = 5  &\to    2a = 1  \to a = \frac{1}{2}\\
+            -3 + 2b = 9 &\to    2b = 12 \to b = 6\\
+            1 + 2c = -6 &\to    2c = -7 \to c = -\frac{7}{2}\\
+            7 + 2d = 8  &\to    2d = 1  \to d = \frac{1}{2}
+        \end{align}
+        Ergo, $x = \left( \frac{1}{2}, 6, -\frac{7}{2}, \frac{1}{2} \right)$.
+
+\section{Problem 10}
+    Explain why there does not exist $\lambda \in \mathbb{C}$ such that $\lambda(2 - 3i, 5 + 4i, -6 + 7i) = (12 - 5i, 7 + 22i, -32 - 9i)$.
+
+    \subsection{Solution}
+        For $\lambda$ to exist, it would require that $\lambda(2 - 3i) = 12 - 5i$ and $\lambda(5 + 4i) = 7 + 22i$ and $\lambda(-6 + 7i) = -32 - 9i$.
+        There is a value of $\lambda$ so that $\lambda(2 - 3i) = 12 - 5i$, that being $\lambda = 3 + 2i$.
+        \begin{equation}
+            (3 + 2i)(2 - 3i) = 6 + 6 - 9i + 4i = 12 - 5i
+        \end{equation}
+        Try doing the same for checking if $\lambda(5 + 4i) = 7 + 22i$.
+        \begin{equation}
+            (3 + 2i)(5 + 4i) = 15 - 8 + 10i + 12i = 7 + 22i
+        \end{equation}
+        Do the same for if $\lambda(-6 + 7i) = -32 - 9i$.
+        \begin{equation}
+            (3 + 2i)(-6 + 7i) = -18 - 14 + 21i - 12i = -32 + 9i
+        \end{equation}
+        Since $-32 + 9i \neq -32 - 9i$, this invalidates this as an answer.
+
+        If there were another $\mu \in \mathbb{C}$ so that $\lambda(5 + 4i) = 7 + 22i$ and $\mu(5 + 4i) = 7 + 22i$, that would mean $\lambda = \mu$, and as a result $\mu(-6 + 7i) \neq -32 - 9i$.
+        Conclusively, this means that there does not exist $\lambda \in \mathbb{C}$ such that $\lambda(2 - 3i, 5 + 4i, -6 + 7i) = (12 - 5i, 7 + 22i, -32 - 9i)$.
+
+\section{Problem 11}
+    Show that $(x + y) + z = x + (y + z)$ for all $x,y,z \in \mathbb{F}^n$.
+
+    \subsection{Solution}
+    \begin{proof}
+        Let $x,y,z \in \mathbb{F}^n$.
+    \end{proof}
+
+\section{Problem 12}
+    Show that $(ab)x = a(bx)$ for all $x \in \mathbb{F}^n$ and all $a,b, \in \mathbb{F}^n$.
+
+\section{Problem 13}
+    Show that $1x = x$ for all $x \in \mathbb{F}^n$.
+
+\section{Problem 14}
+    Show that $\lambda(x + y) = \lambda x + \lambda y$ for all $\lambda \in \mathbb{F}$ and all $x,y \in \mathbb{F}^n$.
+
+\section{Problem 15}
+    Show that $(a + b)x = ax + bx$ for all $a,b \in \mathbb{F}$ and all $x \in \mathbb{F}^n$.
+
 \end{document}
