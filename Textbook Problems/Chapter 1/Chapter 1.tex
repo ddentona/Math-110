@@ -243,6 +243,16 @@
     \subsection{Solution}
     \begin{proof}
         Let $x,y,z \in \mathbb{F}^n$.
+        Add together $(x + y) + z$ term by term.
+        \begin{align}
+            (x + y) + z &=  ((x_1, \dots, x_n) + (y_1, \dots, y_n)) + (z_1, \dots, z_n)\\
+                &=  (x_1 + y_1, \dots, x_n + y_n) + (z_1, \dots, z_n)\\
+                &=  ((x_1 + y_1) + z_1, \dots, (x_n + y_n) + z_n)\\
+                &=  (x_1 + (y_1 + z_1), \dots, x_n + (y_n + z_n))\\
+                &=  (x_1, \dots, x_n) + (y_1 + z_1, \dots, y_n + z_n)\\
+                &=  (x_1, \dots, x_n) + ((y_1, \dots, y_n) + (z_1, \dots, z_n))
+                =   x + (y + z)
+        \end{align}
     \end{proof}
 
 \section{Problem 12}

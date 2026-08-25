@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1787686864.46409 "/Users/dentonaingworth/Documents/UC Berkeley/Math-110/Textbook Problems/Chapter 1/Chapter 1.tex" "Chapter 1.pdf" "Chapter 1" 1787686864.81373 0
-  "/Users/dentonaingworth/Documents/UC Berkeley/Math-110/Textbook Problems/Chapter 1/Chapter 1.tex" 1787686864.27948 12239 b6aa9b8ed69f34ae6a743dfb65af2790 ""
+["pdflatex"] 1787689677.50765 "/Users/dentonaingworth/Documents/UC Berkeley/Math-110/Textbook Problems/Chapter 1/Chapter 1.tex" "Chapter 1.pdf" "Chapter 1" 1787689677.83971 0
+  "/Users/dentonaingworth/Documents/UC Berkeley/Math-110/Textbook Problems/Chapter 1/Chapter 1.tex" 1787689677.28481 12812 ba364e977763fd37aed884a21634f2a4 ""
   "/usr/local/texlive/2024/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2024/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
   "/usr/local/texlive/2024/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1246382020 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
@@ -54,8 +54,8 @@
   "/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1727305248.69286 5467645 128b85b7cde5f5edc5cb7f1dd7ff8736 ""
   "/usr/local/texlive/2024/texmf-var/web2c/pdftex/pdflatex.fmt" 1727305230 8221424 9bdbcc07e109911bb30a75dc8990d89e ""
   "/usr/local/texlive/2024/texmf.cnf" 1710266656 577 e590dabc9e28c5b61546e15f63eebcdf ""
-  "Chapter 1.aux" 1787686864.77909 2840 4caf1469c65629b9c7ed52940575753e "pdflatex"
-  "Chapter 1.tex" 1787686864.27948 12239 b6aa9b8ed69f34ae6a743dfb65af2790 ""
+  "Chapter 1.aux" 1787689677.80889 2840 1d85a2e003207fd66689660e608d8d47 "pdflatex"
+  "Chapter 1.tex" 1787689677.28481 12812 ba364e977763fd37aed884a21634f2a4 ""
   (generated)
   "Chapter 1.aux"
   "Chapter 1.log"
